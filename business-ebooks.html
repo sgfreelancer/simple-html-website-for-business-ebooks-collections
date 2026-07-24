@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business eBooks Collection</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0b5ed7;
+    color:#fff;
+    text-align:center;
+    padding:30px 15px;
+}
+
+header h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav{
+    background:#084298;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+    background:white;
+}
+
+.hero h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 12px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#0b5ed7;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#0b5ed7;
+    color:white;
+    padding:10px 18px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.section{
+    margin-top:60px;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.category{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 3px 8px rgba(0,0,0,.08);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+@media(max-width:768px){
+header h1{
+font-size:28px;
+}
+.hero h2{
+font-size:26px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Business eBooks Collection</h1>
+<p>Explore Premium Business Knowledge, Leadership & Entrepreneurship Books</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Categories</a>
+<a href="#">Popular</a>
+<a href="#">New Releases</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Grow Your Business Knowledge</h2>
+<p>
+Discover hundreds of business eBooks covering entrepreneurship,
+marketing, leadership, finance, startups, productivity,
+management, investing, negotiation, and personal development.
+</p>
+</section>
+
+<div class="container">
+
+<h2>Featured eBooks</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Business+Strategy" alt="">
+<div class="card-content">
+<h3>Business Strategy</h3>
+<p>Master strategic planning, competitive advantage, and sustainable business growth.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Leadership" alt="">
+<div class="card-content">
+<h3>Leadership</h3>
+<p>Improve leadership skills, team management, communication, and decision making.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Entrepreneurship" alt="">
+<div class="card-content">
+<h3>Entrepreneurship</h3>
+<p>Learn how to launch, manage, and scale successful startup businesses.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Marketing" alt="">
+<div class="card-content">
+<h3>Marketing</h3>
+<p>Digital marketing, branding, customer acquisition, and business promotion guides.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Finance" alt="">
+<div class="card-content">
+<h3>Business Finance</h3>
+<p>Financial planning, budgeting, investments, and cash flow management.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x500?text=Sales" alt="">
+<div class="card-content">
+<h3>Sales Excellence</h3>
+<p>Boost your sales performance using modern selling techniques and negotiation skills.</p>
+<a href="#" class="btn">Read More</a>
+</div>
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Browse Categories</h2>
+
+<div class="categories">
+
+<div class="category">Entrepreneurship</div>
+<div class="category">Startups</div>
+<div class="category">Leadership</div>
+<div class="category">Marketing</div>
+<div class="category">Finance</div>
+<div class="category">Sales</div>
+<div class="category">Management</div>
+<div class="category">Investing</div>
+<div class="category">Productivity</div>
+<div class="category">Business Psychology</div>
+<div class="category">Negotiation</div>
+<div class="category">Personal Development</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>Why Choose Our Collection?</h2>
+
+<ul style="line-height:2;margin-top:20px;padding-left:20px;">
+<li>Thousands of curated business eBooks</li>
+<li>Entrepreneurship and startup resources</li>
+<li>Leadership and management guides</li>
+<li>Digital marketing and branding books</li>
+<li>Finance, investing, and accounting resources</li>
+<li>Available on desktop, tablet, and mobile devices</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+<p>&copy; 2026 Business eBooks Collection. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
